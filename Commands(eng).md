@@ -6,14 +6,14 @@
 
 ### `download:address:daily`
 
-- Download [Korean street name address daily change] (https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=match) and record it in `PROJECT_ROOT/resources/daily/`.
+- Download [Korean street name address daily change](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=match) and record it in `PROJECT_ROOT/resources/daily/`.
   - Download the file corresponding to the execution date.
 - It's best to do a `crontab' between 08:00 and 09:00.
 - The file name has the format `AlterD.JUSUMT.20210902.MATCHING_[ROAD|JUSO|JIBUN|ADDINFO].txt`.
 
 ### `download:address:total`
 
-- Download [All Korean street name addresses] (https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=match) and record it in `PROJECT_ROOT/resources/total/`.
+- Download [All Korean street name addresses](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=match) and record it in `PROJECT_ROOT/resources/total/`.
   - Download the file corresponding to the execution month. If it is September 14, 2021, download the full data for September 2021.
 - The file name takes the form below.
   - Additional information: `additional_info_region name.txt`
@@ -23,19 +23,19 @@
 
 ### `download:summary:total`
 
-- Download [Korea Location Information Summary] (https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=geodata) and record it in `PROJECT_ROOT/resources/total/`.
+- Download [Korea Location Information Summary](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=geodata) and record it in `PROJECT_ROOT/resources/total/`.
   - Download the file corresponding to the execution month. If it is September 14, 2021, download the full data for September 2021.
 - The file name has the format `entrc_region name.txt`.
 
 ### `download:summary:monthly`
 
-- Download [Korea Location Information Summary Monthly Changes] (https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=geodata) and record it in `PROJECT_ROOT/resources/month/`.
+- Download [Korea Location Information Summary Monthly Changes](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=geodata) and record it in `PROJECT_ROOT/resources/month/`.
   - Download the file corresponding to the execution month. If it is September 14, 2021, download the change data for September 2021.
 - The file name has the format `entrc_mod.txt`.
 
 ### `download:zipcode:total`
 
-- Download [All Korean Postal Codes] (https://www.epost.go.kr/search/zipcode/areacdAddressDown.jsp) and record it in `PROJECT_ROOT/resources/total/`.
+- Download [All Korean Postal Codes](https://www.epost.go.kr/search/zipcode/areacdAddressDown.jsp) and record it in `PROJECT_ROOT/resources/total/`.
   - Download the file corresponding to the execution month. If it is September 14, 2021, download the full data for September 2021.
 - The file name has the format `zipcode_region name.txt`.
 
