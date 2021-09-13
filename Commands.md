@@ -38,3 +38,8 @@
   - 실행월에 해당하는 파일을 다운로드 합니다. 만약 2021년 09월 14일이라면 2021년 09월의 전체 데이터를 다운받습니다.
 - 파일명은 `zipcode_지역명.txt` 형식을 지닙니다.
 
+`setup:import:address`
+
+- [Prisma ORM](https://www.prisma.io/)를 사용하여 데이터베이스의 스키마를 먼저 생성합니다.
+- `download:address:total` 이후 파일시스템에 쓴 데이터를 데이터베이스에 import 합니다.
+  - [`MYSQL LOAD DATA`](https://dev.mysql.com/doc/refman/8.0/en/load-data.html) 명령어를 사용합니다.
