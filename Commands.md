@@ -8,7 +8,7 @@
 
 - [한국 도로명주소 일일 변동분](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=match)을 다운로드하여 `PROJECT_ROOT/resources/daily/`에 기록합니다.
   - 실행일에 해당하는 파일을 다운로드 합니다.
-- 08시 ~ 09시에 crontab을 수행하는 것이 가장 좋은 시간대입니다. 
+- 08시 ~ 09시에 `crontab`을 수행하는 것이 가장 좋은 시간대입니다. 
 - 파일명은 `AlterD.JUSUMT.20210902.MATCHING_[ROAD|JUSO|JIBUN|ADDINFO].txt` 형식을 지닙니다.
 
 ### `download:address:total`
@@ -42,14 +42,14 @@
 ### `setup:import:address`
 
 - [Prisma ORM](https://www.prisma.io/)를 사용하여 데이터베이스의 스키마를 먼저 생성합니다.
-- `download:address:total` 이후 파일시스템에 쓴 데이터를 데이터베이스에 import 합니다.
+- [`download:address:total`](https://github.com/SWM-SparkPlus/db-updater/wiki/Commands#downloadaddresstotal) 이후 파일시스템에 쓴 데이터를 데이터베이스에 import 합니다.
   - [`MYSQL LOAD DATA`](https://dev.mysql.com/doc/refman/8.0/en/load-data.html) 명령어를 사용합니다.
   - MySQL 컨테이너 애플리케이션을 목표로 합니다. 그러므로 데이터 다운로드 후 `volume` 옵션을 사용한 컨테이너를 생성해야 명령어가 정상적으로 동작합니다.
 - x86_64 4 Core CPU 기준 5분 내외로 소요됩니다.
 
 ### `setup:integrated:address`
 
-- `setup:import:address` 실행 이후 사용해야 하는 명령어입니다.
+- [`setup:import:address`](https://github.com/SWM-SparkPlus/db-updater/wiki/Commands#setupimportaddress) 실행 이후 사용해야 하는 명령어입니다.
   - 위의 명령어를 통한 전체 테이블에 대한 명령을 수행합니다.
 - 도로명코드, 도로명주소, 지번주소 테이블로부터 [Spark+ Plugin](https://github.com/SWM-SparkPlus/spark-plugin)에서 사용할 통합 주소 데이터베이스를 생성하는 명령어입니다.
 
@@ -57,7 +57,7 @@
 
 - 데이터베이스 일일 최신화를 실행하는 명령어입니다.
 - 도로명주소 개발자 센터의 일일 변동분을 다운받고 다운받은 데이터를 데이터베이스에 업데이트하는 명령어입니다.
-- `download:address:daily` 명령어를 우선적으로 실행합니다.
+- [`download:address:daily`](https://github.com/SWM-SparkPlus/db-updater/wiki/Commands#downloadaddressdaily) 명령어를 우선적으로 실행합니다.
 
 ### `update:address:acc`
 
