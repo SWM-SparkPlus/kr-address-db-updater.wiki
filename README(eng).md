@@ -63,6 +63,18 @@ $ docker-compose up -d
 ###
 
 $ npm run setup:import:address
+
+###
+#  7. Update not updated data
+###
+
+$ npm run update:address:acc
+
+###
+#  Optional. Update daily changed data. Recommend register this script on crontab on every UTC 0 a.m.
+###
+
+$ npm run update:address:daily
 ```
 
 ## Table schemas
