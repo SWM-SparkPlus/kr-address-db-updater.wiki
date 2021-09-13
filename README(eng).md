@@ -165,7 +165,7 @@ Table for Spark+ plugin used for zipcode mapping, area mapping, address search.
 | Order | Column Name(Korean)     | Real Column Name                | Length | Data Format | PK  | Etc                                                                 |
 | ---- | ---------- | ------------------------- | ---- | ---- | --- | -------------------------------------------------------------------- |
 | 1    | 관리번호   | manage_number             | 25   | String | PK  | FK                                                                   |
-| 2    | 도로명코드 | roadname_code             | 12   | String |     | Referenced roadname_address table. 참고용                                            |
+| 2    | 도로명코드 | roadname_code             | 12   | String |     | Referenced roadname_address table.                                            |
 | 3    | 우편번호   | zipcode                   | 5    | String |     | Referenced roadname_address table.(zipcode is same as basic_state_number) Use for mapping zipcode          |
 | 4    | 시도명     | sido                      | 20   | String |     | Referenced roadname_code table. Use for generate roadname_address.                                 |
 | 5    | 시군구명   | sigungu                   | 20   | String |     | Referenced roadname_code table. Use for generate roadname_address.                                 |
