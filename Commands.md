@@ -69,3 +69,7 @@
 
 - 데이터베이스의 스키마를 [`PROJECT_ROOT/prisma/prisma.schema`](https://github.com/SWM-SparkPlus/db-updater/blob/master/prisma/schema.prisma) 파일과 동기화하는 역할을 수행합니다.
 - 5초 내외로 동기화가 가능합니다.
+
+### `setup:all`
+
+- 주소 데이터베이스 전체 및 변동분 다운 - MySQL 컨테이너 생성 - 데이터베이스 스키마 생성 및 구축을 구행합니다.
