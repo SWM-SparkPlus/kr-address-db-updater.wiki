@@ -69,3 +69,7 @@
 
 - It plays the role of synchronizing the schema of the database with the [`PROJECT_ROOT/prisma/prisma.schema`](https://github.com/SWM-SparkPlus/db-updater/blob/master/prisma/schema.prisma) file. do.
 - Synchronization is possible in less than 5 seconds.
+
+### `setup:all`
+
+- Run database file download - create - import - update script
