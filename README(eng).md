@@ -60,6 +60,8 @@ $ npm run setup:all
 
 $ npm run setup:integrated:address
 
+```
+
 ## Table schemas
 
 ### Roadname codes
