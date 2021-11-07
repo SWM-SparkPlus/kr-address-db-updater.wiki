@@ -1,4 +1,4 @@
-# db-updater
+# kr-address-db-updater
 
 This is a batch program package to easy-to-build integrated Korean addressing system database for [Spark+ project.](https://github.com/SWM-SparkPlus/spark-plugin)
 
