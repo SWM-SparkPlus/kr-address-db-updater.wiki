@@ -1,4 +1,4 @@
-# DB Updater
+# kr-address-db-updater
 
 이 저장소는 소프트웨어 마에스트로 제 12기 팀 Spark+의 한국 주소체계 데이터베이스를 구축하기 위해 **MySQL 데이터베이스 구축**과 **데이터베이스 최신화를 자동화**하는 시스템을 `Node.js`와 `TypeScript`로 구현합니다.
 
